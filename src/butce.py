@@ -35,3 +35,24 @@ class Butce:
     def bakiye(self):
         """Toplam gelirden toplam gideri çıkarır."""
         return self.toplam(GELIR) - self.toplam(GIDER)
+
+    def kategori_giderleri(self):
+        """Her kategoride ne kadar harcandığını sözlük olarak döndürür.
+
+        Örnek sonuç: {"Market": 1250.0, "Ulaşım": 300.0}
+        """
+        giderler = {}
+        for islem in self.islemler:
+            if islem.tur == GIDER:
+                onceki = giderler.get(islem.kategori, 0)
+                giderler[islem.kategori] = onceki + islem.tutar
+        return giderler
+
+    def limit_kullanim_orani(self):
+        """Harcanan paranın limite oranını yüzde olarak döndürür.
+
+        Limit belirlenmemişse (0) bölme yapılamaz, bu yüzden None döner.
+        """
+        if self.limit <= 0:
+            return None
+        return self.toplam(GIDER) / self.limit * 100
