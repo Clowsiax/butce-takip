@@ -1,0 +1,65 @@
+{
+  "limit": 12000,
+  "islemler": [
+    {
+      "tutar": 18000,
+      "tur": "gelir",
+      "kategori": "Maaş",
+      "tarih": "01.12.2026"
+    },
+    {
+      "tutar": 2500,
+      "tur": "gelir",
+      "kategori": "Burs",
+      "tarih": "05.12.2026"
+    },
+    {
+      "tutar": 4250,
+      "tur": "gider",
+      "kategori": "Fatura",
+      "tarih": "03.12.2026"
+    },
+    {
+      "tutar": 1840.5,
+      "tur": "gider",
+      "kategori": "Market",
+      "tarih": "06.12.2026"
+    },
+    {
+      "tutar": 620,
+      "tur": "gider",
+      "kategori": "Ulaşım",
+      "tarih": "08.12.2026"
+    },
+    {
+      "tutar": 950,
+      "tur": "gider",
+      "kategori": "Eğlence",
+      "tarih": "12.12.2026"
+    },
+    {
+      "tutar": 1325.75,
+      "tur": "gider",
+      "kategori": "Market",
+      "tarih": "15.12.2026"
+    },
+    {
+      "tutar": 310,
+      "tur": "gider",
+      "kategori": "Ulaşım",
+      "tarih": "18.12.2026"
+    },
+    {
+      "tutar": 780,
+      "tur": "gider",
+      "kategori": "Market",
+      "tarih": "22.12.2026"
+    },
+    {
+      "tutar": 400,
+      "tur": "gider",
+      "kategori": "Diğer",
+      "tarih": "24.12.2026"
+    }
+  ]
+}
