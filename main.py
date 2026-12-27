@@ -28,6 +28,8 @@ def islem_ekle(butce, tur):
     tarih = date.today().strftime("%d.%m.%Y")
     butce.islem_ekle(Islem(tutar, tur, kategori, tarih))
     print("İşlem eklendi.")
+    if tur == GIDER:
+        arayuz.limit_durumu_goster(butce)
 
 
 def islem_sil(butce):
@@ -77,4 +79,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (KeyboardInterrupt, EOFError):
+        # Ctrl+C'ye basılınca hata mesajı yerine düzgün bir çıkış yapılır.
+        print("\nProgram kapatıldı.")
