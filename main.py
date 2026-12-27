@@ -30,6 +30,18 @@ def islem_ekle(butce, tur):
     print("İşlem eklendi.")
 
 
+def islem_sil(butce):
+    """İşlemleri listeler ve kullanıcının seçtiği işlemi siler."""
+    if not butce.islemler:
+        print("Silinecek işlem yok.")
+        return
+    arayuz.islemleri_goster(butce.islemler)
+    sira = arayuz.numara_al("Silinecek işlem numarası: ",
+                            len(butce.islemler))
+    butce.islem_sil(sira)
+    print("İşlem silindi.")
+
+
 def verileri_kaydet(butce):
     """Bütçeyi dosyaya yazar; yazılamazsa kullanıcıyı uyarır."""
     if not dosya.kaydet(butce, VERI_DOSYASI):
@@ -48,8 +60,12 @@ def main():
             islem_ekle(butce, GIDER)
         elif secim == "3":
             arayuz.islemleri_goster(butce.islemler)
+        elif secim == "4":
+            islem_sil(butce)
         elif secim == "5":
             arayuz.rapor_goster(butce)
+        elif secim == "6":
+            butce.limit = arayuz.sayi_al("Yeni harcama limiti (TL): ")
         elif secim == "0":
             print("Güle güle!")
             break
