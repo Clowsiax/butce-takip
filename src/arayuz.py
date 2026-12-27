@@ -45,3 +45,20 @@ def numara_al(mesaj, en_buyuk):
             print(f"1 ile {en_buyuk} arasında bir sayı girin.")
         except ValueError:
             print("Lütfen bir sayı girin.")
+
+
+def kategori_sec(kategoriler):
+    """Kategorileri numaralı listeler, seçilen kategorinin adını döndürür."""
+    for sira, kategori in enumerate(kategoriler, start=1):
+        print(f"  {sira}. {kategori}")
+    secim = numara_al("Kategori numarası: ", len(kategoriler))
+    return kategoriler[secim - 1]
+
+
+def islemleri_goster(islemler):
+    """İşlemleri numaralı bir liste halinde ekrana yazar."""
+    if not islemler:
+        print("Henüz kayıtlı işlem yok.")
+        return
+    for sira, islem in enumerate(islemler, start=1):
+        print(f"{sira:>3}. {islem.satir_metni()}")
