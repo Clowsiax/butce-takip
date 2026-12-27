@@ -1,0 +1,2 @@
+# Bu proje yalnızca Python'un standart kütüphanesini kullanır
+# (json, os, datetime). Harici kütüphane kurmaya gerek yoktur.
